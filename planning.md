@@ -5,3 +5,7 @@
 02:00 PM - 06:00 PM -- Focused in classroom
 
 06:00 PM - ........ -- Personnals projects .
+
+
+
+Error line add volontairement. 
